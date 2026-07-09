@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Department of Justice — Resmî Rol Yapma Platformu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="doj-root">
+  <div class="doj-storage-banner" id="doj-storage-banner" style="display:none;"></div>
+
+  <header class="doj-header">
+    <div class="doj-header-inner">
+      <div class="doj-brand">
+        <img class="seal-img"
+             src="https://upload.wikimedia.org/wikipedia/commons/5/54/Seal_of_the_United_States_Department_of_Justice.svg"
+             alt="Department of Justice Mührü"
+             onerror="this.style.display='none'">
+        <span class="doj-brand-text">
+          <span class="k">Resmî Rol Yapma Platformu</span>
+          <span class="t">Department of Justice</span>
+        </span>
+      </div>
+      <nav class="doj-nav" id="doj-nav"></nav>
+    </div>
+  </header>
+
+  <main class="doj-page" id="doj-app"></main>
+
+  <footer class="doj-footer2">
+    <div class="doj-footer2-inner">
+      <div class="doj-footer2-grid">
+        <div class="doj-footer2-brand">
+          <p class="t">Department of Justice</p>
+          <p>Blaine County'yi ve eyaleti kanun önünde eşit, şeffaf ve dürüst biçimde temsil etmeye kararlı bir rol yapma departmanıyız. Adalet, hesap verebilirlik ve topluma hizmet önceliğimizdir.</p>
+        </div>
+        <div>
+          <h4>Navigasyon</h4>
+          <a href="#hakkimizda">Hakkımızda</a>
+          <a href="#hq">DOJ HQ</a>
+          <a href="#personel">Personeller</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#form-basvuru">Formlar</a>
+        </div>
+        <div>
+          <h4>Kaynaklar</h4>
+          <button type="button" class="doj-flink" onclick="window.dojOpenLegal('terms')">Hizmet Şartları</button>
+          <button type="button" class="doj-flink" onclick="window.dojOpenLegal('privacy')">Gizlilik Politikası</button>
+          <button type="button" class="doj-flink" onclick="window.dojOpenLegal('rules')">Topluluk Kuralları</button>
+          <a href="#form-destek">Destek Ekibi</a>
+        </div>
+        <div class="doj-footer-cta">
+          <h4>Ekibe Katıl</h4>
+          <p>Blaine County'yi korumak cesaret, dürüstlük ve özveri gerektirir. Kanun uygulama kariyerine bugün başla.</p>
+          <a href="#form-basvuru">Şimdi Başvur →</a>
+        </div>
+      </div>
+
+      <div class="doj-footer-disclaimer">
+        ⚠ Bu site, gerçek United States Department of Justice ile hiçbir resmi bağlantı taşımamaktadır. Tamamen bir rol yapma (roleplay) topluluğu tarafından oluşturulmuş hayali bir platformdur.
+      </div>
+
+      <div class="doj-footer-bottom">
+        <span>© 2019–<span id="doj-year"></span> Department of Justice Online. Tüm hakları saklıdır.</span>
+        <span>GELİŞTİRİCİ: DOJ TEAM</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
